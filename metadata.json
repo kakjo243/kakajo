@@ -1,0 +1,6 @@
+{
+  "name": "Kakajo",
+  "description": "Réseau social mobile-first de vidéos verticales : fil fluide, interactions sociales en temps réel, création, messagerie et dossier projet.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
